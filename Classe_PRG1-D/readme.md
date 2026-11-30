@@ -231,13 +231,18 @@
 
 ### Mardi
 - **Cours**
+	- [Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxqzex0eipugn00o3yqk5t)
+	- Chap 8 => slide ..
 
 - **Labo**
+	- Labo 06
 
 ### Vendredi
 - **Cours**
+	- Chap 8 => slide ..
 
 - **Labo**
+	- Labo 06
 
 ---
 > ## <a name="semaine_12"></a>SEMAINE 12 - 07.12.2026 - 13.12.2026 [⬆︎](readme.md#start)
