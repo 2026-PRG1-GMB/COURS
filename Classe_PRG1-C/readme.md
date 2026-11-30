@@ -246,7 +246,7 @@
 ### Lundi
 - **Cours**
   - [Revue Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxhb740ehkugn0z7961oaf)
-  - Chap 8 => slide ..
+  - Chap 8 => slide 31
 
 ### Jeudi
 - **Labo**

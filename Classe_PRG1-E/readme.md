@@ -271,7 +271,7 @@ cin >> gauche >> droite;
 
 ### Mardi
 - **Cours**
-  - Chap 7 => slide ...
+  - Chap 7 => terminé
 
 - **Labo**
   - exercices chap 7
