@@ -282,14 +282,14 @@ cin >> gauche >> droite;
 ### Lundi
 - **Cours**
 	- [Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxsjuj0ejqugn0n7jw3fac)
-	- Chap 8 => slide ..
+	- Chap 8 => slide 18
 
 - **Labo**
 	- Labo 06
 
 ### Mardi
 - **Cours**
-	- Chap 8 => slide ..
+	- Chap 8 => slide 31
 
 - **Labo**
 	- Labo 06

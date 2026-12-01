@@ -232,7 +232,7 @@
 ### Mardi
 - **Cours**
 	- [Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxqzex0eipugn00o3yqk5t)
-	- Chap 8 => slide ..
+	- Chap 8 => slide 24
 
 - **Labo**
 	- Labo 06
