@@ -239,7 +239,7 @@
 
 ### Vendredi
 - **Cours**
-	- Chap 8 => slide ..
+	- Chap 8 => slide 40
 
 - **Labo**
 	- Labo 06
