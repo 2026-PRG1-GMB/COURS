@@ -264,14 +264,18 @@
 
 ### Lundi
 - **Cours**
+	- Chap 8 => slide ..
 
 ### Jeudi
 - **Labo**
+	- Exercices chap 8
 
 ### Vendredi
 - **Cours**
+	- Chap 8 => slide ..
 
 - **Labo**
+	- Exercices chap 8
 
 ---
 > ## <a name="semaine_13"></a>SEMAINE 13 - 14.12.2026 - 20.12.2026 [⬆︎](readme.md#start)
