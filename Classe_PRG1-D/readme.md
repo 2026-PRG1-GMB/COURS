@@ -252,14 +252,16 @@
 	- Chap 8 => slide ..
 
 - **Labo**
-	- Exercices chap 8
+   - Exercices chap 8
+   - [Révision Chap 6, 7, 8](https://opendidac.heig-vd.in/users/evaluations/cmxdidm3g04qcvdiwyffqkc6d)
 
 ### Vendredi
 - **Cours**
-	- Chap 8 => slide ..
+   - Chap 8 => slide ..
 
 - **Labo**
-	- Exercices chap 8
+   - Exercices chap 8
+   - [Révision Chap 6, 7, 8](https://opendidac.heig-vd.in/users/evaluations/cmxdidm3g04qcvdiwyffqkc6d)
 
 ---
 > ## <a name="semaine_13"></a>SEMAINE 13 - 14.12.2026 - 20.12.2026 [⬆︎](readme.md#start)

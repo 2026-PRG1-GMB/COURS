@@ -299,17 +299,19 @@ cin >> gauche >> droite;
 
 ### Lundi
 - **Cours**
-	- Chap 8 => slide ..
+	- Chap 8 => slide 48
 
 - **Labo**
-	- Exercices chap 8
+   - Exercices chap 8
+   - [Révision Chap 6, 7, 8](https://opendidac.heig-vd.in/users/evaluations/cmxdieuho04rovdiwzd9z047a)
 
 ### Mardi
 - **Cours**
 	- Chap 8 => slide ..
 
 - **Labo**
-	- Exercices chap 8
+   - Exercices chap 8
+   - [Révision Chap 6, 7, 8](https://opendidac.heig-vd.in/users/evaluations/cmxdieuho04rovdiwzd9z047a)
 
 ---
 > ## <a name="semaine_13"></a>SEMAINE 13 - 14.12.2026 - 20.12.2026 [⬆︎](readme.md#start)
