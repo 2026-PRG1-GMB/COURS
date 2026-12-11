@@ -11,7 +11,7 @@ class Date {
 public:
    Date(int jour, int mois, int annee) : jour(jour), mois(mois), annee(annee) {};
    bool operator <  (const Date& autre) const;
-   bool operator >  (const Date& autre) const;
+   bool operator >  (const Date& autre) const { return autre < *this; };
    bool operator >= (const Date& autre) const { return not (*this < autre); };
    bool operator <= (const Date& autre) const { return not (*this > autre); };
    bool operator == (const Date& autre) const;
@@ -41,7 +41,17 @@ ostream& operator<< (ostream & os, const Date& date) {
 }
 
 // ----------------------------------------
-int Date::operator[](size_t i) const {
+int Date::at(size_t i) const {
+   switch (i) {
+      case 0: return jour;
+      case 1: return mois;
+      case 2: return annee;
+      default: throw invalid_argument("??");
+   }
+}
+
+// ----------------------------------------
+int& Date::at(size_t i) {
    switch (i) {
       case 0: return jour;
       case 1: return mois;
@@ -60,15 +70,10 @@ bool Date::operator < (const Date& autre) const {
    if (this->annee != autre.annee)
       return this->annee < autre.annee;
    if (this->mois != autre.mois)
-      return this->mois < autre.mois;
+      return this->mois  < autre.mois;
    return this->jour < autre.jour;
 }
 
-// ----------------------------------------
-bool Date::operator > (const Date& autre) const {
-   return not (*this == autre)
-      and not (*this  < autre);
-}
 // ----------------------------------------
 bool Date::operator == (const Date& autre) const {
    return this->annee == autre.annee
