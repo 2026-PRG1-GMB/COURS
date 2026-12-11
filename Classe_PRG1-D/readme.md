@@ -249,7 +249,7 @@
 
 ### Mardi
 - **Cours**
-	- Chap 8 => slide ..
+	- Chap 8 => slide 42
 
 - **Labo**
    - Exercices chap 8
@@ -257,7 +257,7 @@
 
 ### Vendredi
 - **Cours**
-   - Chap 8 => slide ..
+   - Chap 8 => slide fin
 
 - **Labo**
    - Exercices chap 8
